@@ -1,0 +1,28 @@
+# BILDQUELLEN
+# Format pro Zeile:   dateiname.jpg   Bild-URL
+# Zeilen mit # davor werden ignoriert. Danach "bilder-laden.sh" (Mac/Linux) oder
+# "bilder-laden.ps1" (Windows) ausführen – die Bilder landen im Ordner images/.
+#
+# So kommen Sie an die URL: Bild auf unsplash.com oder pexels.com öffnen,
+# Rechtsklick auf das Bild > "Bildadresse kopieren" und hier hinter den Dateinamen einfügen.
+# (Unsplash/Pexels-Bilder dürfen kostenlos auch kommerziell genutzt werden.)
+#
+# Suchbegriffe (Links zum Anklicken):
+#  hero.jpg           https://unsplash.com/s/photos/carpentry-workshop
+#  werkstatt.jpg      https://unsplash.com/s/photos/woodworking-tools
+#  moebel.jpg         https://unsplash.com/s/photos/wooden-furniture
+#  kueche.jpg         https://unsplash.com/s/photos/wooden-kitchen
+#  innenausbau.jpg    https://unsplash.com/s/photos/wood-interior
+#  fenster-tueren.jpg https://unsplash.com/s/photos/wooden-door
+#  treppen.jpg        https://unsplash.com/s/photos/wooden-staircase
+#  reparatur.jpg      https://unsplash.com/s/photos/wood-restoration
+#
+# Eintragen (Beispiel – "#" entfernen und URL ersetzen):
+# hero.jpg           https://images.unsplash.com/photo-XXXXXXXX?w=1800&q=80&fm=jpg
+# werkstatt.jpg      https://images.unsplash.com/photo-XXXXXXXX?w=1400&q=80&fm=jpg
+# moebel.jpg         https://images.unsplash.com/photo-XXXXXXXX?w=1000&q=80&fm=jpg
+# kueche.jpg         https://images.unsplash.com/photo-XXXXXXXX?w=1000&q=80&fm=jpg
+# innenausbau.jpg    https://images.unsplash.com/photo-XXXXXXXX?w=1000&q=80&fm=jpg
+# fenster-tueren.jpg https://images.unsplash.com/photo-XXXXXXXX?w=1000&q=80&fm=jpg
+# treppen.jpg        https://images.unsplash.com/photo-XXXXXXXX?w=1000&q=80&fm=jpg
+# reparatur.jpg      https://images.unsplash.com/photo-XXXXXXXX?w=1000&q=80&fm=jpg

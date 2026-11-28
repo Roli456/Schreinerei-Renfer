@@ -1,0 +1,87 @@
+:root {
+  --wood-dark: #3b2a1d;
+  --wood: #8a5a32;
+  --wood-light: #c99a62;
+  --cream: #faf6ef;
+  --cream-2: #f0e8da;
+  --text: #2b2118;
+  --radius: 10px;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif;
+  color: var(--text);
+  background: var(--cream);
+  line-height: 1.65;
+}
+img { max-width: 100%; display: block; }
+a { color: var(--wood); }
+.wrap { max-width: 1060px; margin: 0 auto; padding: 0 1.25rem; }
+
+/* Kopfzeile */
+.topbar {
+  position: sticky; top: 0; z-index: 10;
+  display: flex; justify-content: space-between; align-items: center;
+  padding: .85rem 1.25rem;
+  background: rgba(59, 42, 29, .96);
+  backdrop-filter: blur(6px);
+}
+.brand { color: #fff; font-weight: 700; font-size: 1.15rem; text-decoration: none; letter-spacing: .02em; }
+.topbar nav a { color: var(--cream-2); text-decoration: none; margin-left: 1.25rem; font-size: .95rem; }
+.topbar nav a:hover { color: var(--wood-light); }
+
+/* Hero */
+.hero {
+  min-height: 78vh;
+  display: flex; align-items: center;
+  background: var(--wood-dark) center/cover no-repeat;
+  color: #fff;
+}
+.hero-inner { max-width: 720px; padding: 4rem 1.25rem 4rem max(1.25rem, calc((100vw - 1060px) / 2 + 1.25rem)); }
+.hero h1 { font-size: clamp(2.2rem, 6vw, 3.6rem); line-height: 1.1; margin: 0 0 1rem; }
+.hero p { font-size: 1.2rem; margin: 0 0 2rem; color: #f3ebdd; }
+.btn {
+  display: inline-block; padding: .85rem 1.6rem;
+  background: var(--wood-light); color: var(--wood-dark);
+  border-radius: 999px; font-weight: 700; text-decoration: none;
+}
+.btn:hover { background: #dcb07a; }
+
+/* Sektionen */
+.section { padding: 4.5rem 0; }
+.section.alt { background: var(--cream-2); }
+h2 { font-size: clamp(1.6rem, 4vw, 2.2rem); margin: 0 0 1.5rem; color: var(--wood-dark); }
+.lead { font-size: 1.1rem; max-width: 640px; margin-top: -.5rem; }
+
+/* Karten */
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 1.5rem; }
+.card { background: #fff; border-radius: var(--radius); overflow: hidden; box-shadow: 0 2px 12px rgba(59,42,29,.1); }
+.card img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; background: var(--cream-2); }
+.card-body { padding: 1.1rem 1.25rem 1.4rem; }
+.card h3 { margin: 0 0 .4rem; color: var(--wood-dark); }
+.card p { margin: 0; }
+
+/* Über uns */
+.about { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; align-items: center; }
+.about img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); box-shadow: 0 2px 12px rgba(59,42,29,.15); }
+
+/* Kontakt */
+.contact { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1.25rem; margin-top: 1.75rem; }
+.box { background: #fff; border-left: 5px solid var(--wood-light); border-radius: var(--radius); padding: 1.1rem 1.4rem; box-shadow: 0 2px 12px rgba(59,42,29,.08); }
+.box h3 { margin: 0 0 .5rem; color: var(--wood-dark); }
+.box p { margin: .1rem 0; overflow-wrap: anywhere; }
+.lbl { color: #7a6a5a; }
+.maplink { display: inline-block; margin-top: .5rem; font-size: .95rem; }
+.note { margin-top: 1.5rem; color: #6b5a49; font-style: italic; }
+
+/* Fuss */
+.footer { background: var(--wood-dark); color: var(--cream-2); padding: 1.5rem 0; font-size: .9rem; text-align: center; }
+
+@media (max-width: 760px) {
+  .about { grid-template-columns: 1fr; }
+  .topbar nav a { margin-left: .8rem; font-size: .88rem; }
+  .section { padding: 3rem 0; }
+}
